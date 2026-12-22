@@ -135,7 +135,7 @@
       <ul class="tblPages">
       {% for page in site.data.underzpages | sort: 'name'  %}
       <li pagename="{{ page.name }}" asPointer="#">
-        <a href="{{ page.url }}">{{ page.name }}</a>
+        <a href="/UnderZ/{{ page.url }}">{{ page.name }}</a>
       </li>
       {% endfor %}
       </ul>

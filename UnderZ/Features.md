@@ -11,38 +11,38 @@ layout: UnderZ
 
 
 # Page Content:
-* [Javascript changes](http://underz.hlack.net/UnderZ/Features#javascript-changes)
-* * [Function's](http://underz.hlack.net/UnderZ/Features#functions-)
-* * * [callSelf](http://underz.hlack.net/UnderZ/Features#1-callself)
-* * * [bindSelf](http://underz.hlack.net/UnderZ/Features#2-bindself)
-* * * [getSize](http://underz.hlack.net/UnderZ/Features#3-getsize)
-* * [Object's](http://underz.hlack.net/UnderZ/Features#objects-)
-* * * [each](http://underz.hlack.net/UnderZ/Features#1-each)
-* * * [getType](http://underz.hlack.net/UnderZ/Features#2-gettype)
-* * * [isType](http://underz.hlack.net/UnderZ/Features#3-istype)
-* * [Array's](http://underz.hlack.net/UnderZ/Features#arrays-)
-* * * [pushSetter](http://underz.hlack.net/UnderZ/Features#1-pushsetter)
-* * * [unique](http://underz.hlack.net/UnderZ/Features#2-unique)
-* * * [add](http://underz.hlack.net/UnderZ/Features#3-add)
-* * * [inArray](http://underz.hlack.net/UnderZ/Features#4-inarray)
-* * * [remove](http://underz.hlack.net/UnderZ/Features#5-remove)
-* * * [removeAll](http://underz.hlack.net/UnderZ/Features#6-removeall)
-* * * [extend](http://underz.hlack.net/UnderZ/Features#7-extend)
-* * * [mix](http://underz.hlack.net/UnderZ/Features#8-mix)
-* * [String's](http://underz.hlack.net/UnderZ/Features#strings-)
-* * * [replaceArray](http://underz.hlack.net/UnderZ/Features#1-replacearray)
-* * * [replaceAll](http://underz.hlack.net/UnderZ/Features#2-replaceall)
-* * [Date's](http://underz.hlack.net/UnderZ/Features#dates-)
-* * * [getUnixTime](http://underz.hlack.net/UnderZ/Features#1-getunixtime)
-* * * [time](http://underz.hlack.net/UnderZ/Features#2-time)
-* * * [now](http://underz.hlack.net/UnderZ/Features#3-now)
-* * [Math.random](http://underz.hlack.net/UnderZ/Features#mathrandom-)
-* [Variables & Methods (window Bound)](http://underz.hlack.net/UnderZ/Features#variables--methods-window-bound)
-* * [fns Variable](http://underz.hlack.net/UnderZ/Features#fns-variable-)
-* * [timer Method](http://underz.hlack.net/UnderZ/Features#timer-method-)
-* * [_z Method](http://underz.hlack.net/UnderZ/Features#_z-method-)
-* * [_1 Method](http://underz.hlack.net/UnderZ/Features#_1-method-)
-* * [gVar Variable](http://underz.hlack.net/UnderZ/Features#gvar-variable-)
+* [Javascript changes](/UnderZ/Features#javascript-changes)
+* * [Function's](/UnderZ/Features#functions-)
+* * * [callSelf](/UnderZ/Features#1-callself)
+* * * [bindSelf](/UnderZ/Features#2-bindself)
+* * * [getSize](/UnderZ/Features#3-getsize)
+* * [Object's](/UnderZ/Features#objects-)
+* * * [each](/UnderZ/Features#1-each)
+* * * [getType](/UnderZ/Features#2-gettype)
+* * * [isType](/UnderZ/Features#3-istype)
+* * [Array's](/UnderZ/Features#arrays-)
+* * * [pushSetter](/UnderZ/Features#1-pushsetter)
+* * * [unique](/UnderZ/Features#2-unique)
+* * * [add](/UnderZ/Features#3-add)
+* * * [inArray](/UnderZ/Features#4-inarray)
+* * * [remove](/UnderZ/Features#5-remove)
+* * * [removeAll](/UnderZ/Features#6-removeall)
+* * * [extend](/UnderZ/Features#7-extend)
+* * * [mix](/UnderZ/Features#8-mix)
+* * [String's](/UnderZ/Features#strings-)
+* * * [replaceArray](/UnderZ/Features#1-replacearray)
+* * * [replaceAll](/UnderZ/Features#2-replaceall)
+* * [Date's](/UnderZ/Features#dates-)
+* * * [getUnixTime](/UnderZ/Features#1-getunixtime)
+* * * [time](/UnderZ/Features#2-time)
+* * * [now](/UnderZ/Features#3-now)
+* * [Math.random](/UnderZ/Features#mathrandom-)
+* [Variables & Methods (window Bound)](/UnderZ/Features#variables--methods-window-bound)
+* * [fns Variable](/UnderZ/Features#fns-variable-)
+* * [timer Method](/UnderZ/Features#timer-method-)
+* * [_z Method](/UnderZ/Features#_z-method-)
+* * [_1 Method](/UnderZ/Features#_1-method-)
+* * [gVar Variable](/UnderZ/Features#gvar-variable-)
 
 
 ***
@@ -329,7 +329,7 @@ Merage all objects in array to first object using **_z.extend**.
 _z.extend.status = false;
 ```
 > 
-> see [Extinding Object](http://underz.hlack.net/UnderZ/-extend())
+> see [Extinding Object](/UnderZ/-extendObjects())
 
 
 **Example:** 
@@ -391,8 +391,6 @@ _z.testFunc;  // undefined.
 
 Merage all objects in array to first object using **_z.mix**.
 > Return: _**Object**_ First object in the array.
-> 
-> see [Merging Object](http://underz.hlack.net/UnderZ/-mix())
 
 **Example:** 
 
@@ -549,7 +547,7 @@ Date.now(); // 1626914836765
 Replacing **Math.random** with **_z.rnd**, the original in **Math.__random**.
 > Return: _**Number**_ random number.
 > 
-> see [Random number generator](http://underz.hlack.net/UnderZ/-rnd())
+> see [Random number generator](/UnderZ/-rnd())
 
 
 ***
@@ -557,14 +555,13 @@ Replacing **Math.random** with **_z.rnd**, the original in **Math.__random**.
 
 ## Variables & Methods _(window Bound)_
 ### fns Variable :
-> see [Function Tools](http://underz.hlack.net/UnderZ/fns)
 
 
 ***
 
 
 ### timer Method :
-> see [Timer](http://underz.hlack.net/UnderZ/-timer()#timer)
+> see [Timer](/UnderZ/-timer()#timer)
 
 
 ***
@@ -578,7 +575,7 @@ UnderZ library.
 
 
 ### _1 Method :
-> see [.ready()](http://underz.hlack.net/UnderZ/-ready()#method-3-shorter-way)
+> see [.ready()](/UnderZ/-ready()#method-3-shorter-way)
 
 
 ***

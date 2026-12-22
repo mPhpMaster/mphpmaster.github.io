@@ -58,4 +58,4 @@ $ = _z;
 
 
 # How to preform action on element?
-> Please see: [Library Syntax](http://underz.hlack.net/UnderZ/Syntax)
+> Please see: [Library Syntax](/UnderZ/Syntax)
