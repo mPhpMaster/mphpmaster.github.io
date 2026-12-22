@@ -99,7 +99,7 @@ if(location.pathname==='/'&&location.hash==='#ar')location.replace('/ar/')}
         <ul>{% for x in t.aichat.points %}<li>{{ x }}</li>{% endfor %}</ul>
         <div class="acts"><a class="btn" href="{{ mail_demo }}">{{ t.aichat.cta }}</a></div>
       </div>
-      <video controls preload="none" playsinline width="1280" height="720" poster="/assets/home/img/aichat-poster-{{ lang }}.webp" aria-label="{{ t.aichat.video }}"><source src="/assets/home/video/ai-chat-{{ lang }}.mp4" type="video/mp4"></video>
+      <video controls preload="none" playsinline width="1920" height="1080" poster="/assets/home/img/aichat-poster-{{ lang }}.webp" aria-label="{{ t.aichat.video }}"><source src="/assets/home/video/ai-chat-{{ lang }}.mp4" type="video/mp4"></video>
     </div>
     <div class="versus">{% assign sides = 'before,after' | split: ',' %}{% for s in sides %}{% assign st = s | append: '_text' %}{% assign sa = s | append: '_alt' %}
       <figure>

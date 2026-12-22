@@ -60,7 +60,7 @@ aichat:
   cta: Request a demo
   subject: AI Chat demo request
   message: "Hello Mohammad,\n\nI would like a demo of AI Chat.\n\nCompany:\nOur current application:\nWhat we want users to ask or do:\n"
-  video: AI Chat promo video, 35 seconds, English
+  video: AI Chat promo video, 40 seconds, English
   before: Before
   before_text: Open Orders, choose a status, choose a payment method, apply the filters, then read the table.
   before_alt: An orders page with a sidebar, four filters and a table of 12 pending orders
