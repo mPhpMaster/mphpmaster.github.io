@@ -114,7 +114,7 @@ html:not(.js) .ground button,html:not(.js) #copy{display:none}
 /* ---- Contact, footer */
 #contact .acts{margin-top:0}
 .ways{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 32px;margin-top:32px}
-.ways dt{color:#c3d6d7;font-size:14.5px}.ways dd a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;overflow-wrap:anywhere;margin-inline-end:10px}
+.ways dt{color:#c3d6d7;font-size:14.5px}.ways dd b{font-weight:600}.ways dd a,.ways dd b{display:inline-flex;align-items:center;min-height:44px;font-weight:600;overflow-wrap:anywhere;margin-inline-end:10px}
 #copy{font-size:14.5px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:4px 28px;padding-block:18px 28px;font-size:14.5px}
 footer span{margin-inline-end:auto}footer a,footer span{display:inline-flex;align-items:center;min-height:44px}
