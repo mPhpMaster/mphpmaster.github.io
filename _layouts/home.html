@@ -1,0 +1,187 @@
+{%- assign lang = page.lang -%}{%- assign t = site.data.home[lang] -%}{%- assign all = site.data.home.projects -%}{%- assign stats = site.data.stats -%}
+{%- assign base = 'https://mphpmaster.github.io' -%}{%- assign mail = 'mPhpMaster@gmail.com' -%}
+{%- capture mail_project -%}mailto:{{ mail }}?subject={{ t.contact.subject | uri_escape }}&amp;body={{ t.contact.message | uri_escape }}{%- endcapture -%}
+{%- capture mail_demo -%}mailto:{{ mail }}?subject={{ t.aichat.subject | uri_escape }}&amp;body={{ t.aichat.message | uri_escape }}{%- endcapture -%}
+<!DOCTYPE html>
+<html lang="{{ lang }}" dir="{% if lang == 'ar' %}rtl{% else %}ltr{% endif %}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ t.title | escape }}</title>
+<meta name="description" content="{{ t.description | escape }}">
+<link rel="canonical" href="{{ base }}{{ page.url }}">
+<link rel="alternate" hreflang="en" href="{{ base }}/">
+<link rel="alternate" hreflang="ar" href="{{ base }}/ar/">
+<link rel="alternate" hreflang="x-default" href="{{ base }}/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ t.name }}">
+<meta property="og:title" content="{{ t.title | escape }}">
+<meta property="og:description" content="{{ t.description | escape }}">
+<meta property="og:url" content="{{ base }}{{ page.url }}">
+<meta property="og:locale" content="{% if lang == 'ar' %}ar_SA{% else %}en_US{% endif %}">
+<meta property="og:locale:alternate" content="{% if lang == 'ar' %}en_US{% else %}ar_SA{% endif %}">
+<meta property="og:image" content="{{ base }}/assets/home/social-{{ lang }}.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{ t.og_alt | escape }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@mrhlack">
+<meta name="theme-color" content="#ffd02e">
+<link rel="icon" href="/assets/home/icon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/home/readex-{% if lang == 'ar' %}arabic{% else %}latin{% endif %}.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/home/home.css">
+<script>
+{const d=document.documentElement;d.classList.add('js');
+try{const s=localStorage.getItem('theme');if(s==='dark'||s==='light')d.dataset.theme=s;if(localStorage.getItem('pets')==='off')d.classList.add('no-pets')}catch(e){}
+// Links shared while the language lived in the address hash.
+if(location.pathname==='/'&&location.hash==='#ar')location.replace('/ar/')}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Mohammad Al-Safadi","alternateName":["محمد الصفدي","mPhpMaster","hlaCk"],"jobTitle":"Senior Full-Stack Developer & Software Consultant","description":{{ t.description | jsonify }},"url":"{{ base }}/","address":{"@type":"PostalAddress","addressCountry":"SA"},"knowsLanguage":["ar","en"],"knowsAbout":["Web development","Laravel","PHP","Artificial intelligence integration","Software architecture","Databases","Cybersecurity","Computer networking"],"sameAs":["https://github.com/mPhpMaster","https://www.linkedin.com/in/mohammad-al-safadi","https://x.com/mrhlack","https://packagist.org/packages/mphpmaster/"]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">{{ t.skip }}</a>
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="{{ page.url }}">{{ t.name }}</a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav">{{ t.menu }}</button>
+    <nav id="nav" aria-label="{{ t.nav_label }}">
+      {% for n in t.nav %}<a href="#{{ n[0] }}">{{ n[1] }}</a>
+      {% endfor %}
+    </nav>
+    <div class="tools">
+      <button class="theme" type="button" data-dark="{{ t.theme_dark }}" data-light="{{ t.theme_light }}" aria-label="{{ t.theme_dark }}" title="{{ t.theme_dark }}"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path class="moon" d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z"/><g class="sun"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></g></svg></button>
+      {% if lang == 'ar' %}<a class="lang" href="/" hreflang="en" lang="en">English</a>{% else %}<a class="lang" href="/ar/" hreflang="ar" lang="ar">العربية</a>{% endif %}
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1>{{ t.name }}</h1>
+      <p class="role">{{ t.role }}</p>
+      <p class="facts">{{ t.hero.facts }}</p>
+    </div>
+    <div>
+      <p class="lead">{{ t.hero.lead }}</p>
+      <div class="acts"><a class="btn" href="{{ mail_project }}">{{ t.hero.cta }}</a><a class="btn alt" href="#projects">{{ t.hero.cta2 }}</a></div>
+      <p class="links"><a href="https://github.com/mPhpMaster">GitHub</a><a href="https://www.linkedin.com/in/mohammad-al-safadi">LinkedIn</a><a href="https://x.com/mrhlack">X</a><a href="mailto:{{ mail }}" dir="ltr">{{ mail }}</a></p>
+    </div>
+  </div>
+  <div class="stage" id="stage" data-lang="{{ lang }}"></div>
+  <p class="ground"><button type="button" id="pets" data-hide="{{ t.hero.pets_hide }}" data-show="{{ t.hero.pets_show }}">{{ t.hero.pets_hide }}</button> <a href="https://mphpmaster.github.io/pixel-pets/">{{ t.hero.pets_from }}</a></p>
+</section>
+
+<section id="about" class="band"><div class="wrap split">
+  <h2>{{ t.about.heading }}</h2>
+  <div class="prose">{% for x in t.about.body %}<p>{{ x }}</p>{% endfor %}</div>
+</div></section>
+
+<section id="services" class="band tint"><div class="wrap">
+  <h2>{{ t.services.heading }}</h2>
+  <ul class="services">{% for x in t.services.items %}
+    <li><h3>{{ x[0] }}</h3><p>{{ x[1] }}</p></li>{% endfor %}
+  </ul>
+  <div class="ask"><p>{{ t.services.cta_text }}</p><a class="btn" href="{{ mail_project }}">{{ t.services.cta }}</a></div>
+</div></section>
+
+<section id="projects">
+  <div class="deep band" id="ai-chat"><div class="wrap">
+    <h2>{{ t.projects.heading }}</h2>
+    <div class="product">
+      <div>
+        <h3>AI Chat</h3>
+        <p class="lead">{{ t.aichat.tagline }}</p>
+        <p>{{ t.aichat.body }}</p>
+        <ul>{% for x in t.aichat.points %}<li>{{ x }}</li>{% endfor %}</ul>
+        <div class="acts"><a class="btn" href="{{ mail_demo }}">{{ t.aichat.cta }}</a></div>
+      </div>
+      <video controls preload="none" playsinline width="1280" height="720" poster="/assets/home/img/aichat-poster-{{ lang }}.webp" aria-label="{{ t.aichat.video }}"><source src="/assets/home/video/ai-chat-{{ lang }}.mp4" type="video/mp4"></video>
+    </div>
+    <div class="versus">{% assign sides = 'before,after' | split: ',' %}{% for s in sides %}{% assign st = s | append: '_text' %}{% assign sa = s | append: '_alt' %}
+      <figure>
+        <figcaption><h4>{{ t.aichat[s] }}</h4><p>{{ t.aichat[st] }}</p></figcaption>
+        <img src="/assets/home/img/aichat-{{ s }}-{{ lang }}-560.webp" srcset="/assets/home/img/aichat-{{ s }}-{{ lang }}-560.webp 560w, /assets/home/img/aichat-{{ s }}-{{ lang }}-1120.webp 1120w" sizes="(max-width:760px) 92vw, 560px" width="560" height="303" loading="lazy" decoding="async" alt="{{ t.aichat[sa] }}">
+      </figure>{% endfor %}
+    </div>
+    <p class="note">{{ t.aichat.note }}</p>
+  </div></div>
+  <div class="band"><div class="wrap cards three">{% for x in all.featured %}{% if x.image %}
+    {% include home/card.html p=x sizes="(max-width:640px) 92vw, (max-width:980px) 46vw, 360px" %}{% endif %}{% endfor %}
+    {% for x in all.featured %}{% unless x.image %}<div class="wide">{% include home/card.html p=x %}</div>{% endunless %}{% endfor %}
+  </div></div>
+</section>
+
+<section id="expertise" class="band tint"><div class="wrap">
+  <h2>{{ t.expertise.heading }}</h2>
+  <dl class="skills">{% for x in t.expertise.groups %}
+    <div><dt>{{ x[0] }}</dt><dd>{{ x[1] }}</dd></div>{% endfor %}
+  </dl>
+</div></section>
+
+<section id="open-source" class="band sun-band"><div class="wrap">
+  <h2>{{ t.open_source.heading }}</h2>
+  <p class="intro">{{ t.open_source.intro }}</p>
+  <dl class="stats">
+    <div><dt>{{ t.open_source.stats.repos }}</dt><dd>{{ stats.repos }}</dd></div>
+    <div><dt>{{ t.open_source.stats.packages }}</dt><dd>{{ stats.packages }}</dd></div>
+    <div><dt>{{ t.open_source.stats.installs }}</dt><dd>{{ stats.installs_thousands }}{{ t.open_source.thousand }}</dd></div>
+    <div><dt>{{ t.open_source.stats.contributions }}</dt><dd>{{ stats.contributions }}</dd></div>
+  </dl>
+  <p class="note">{{ t.open_source.updated }} <time datetime="{{ stats.updated }}" dir="ltr">{{ stats.updated }}</time>.</p>
+  <ul class="rows">{% for x in all.open_source %}
+    {% include home/row.html p=x h=3 %}{% endfor %}
+  </ul>
+  <div class="acts"><a class="btn" href="https://github.com/mPhpMaster">{{ t.open_source.github }}</a><a class="btn alt" href="https://packagist.org/packages/mphpmaster/">{{ t.open_source.packagist }}</a></div>
+</div></section>
+
+<section id="apps" class="band"><div class="wrap">
+  <h2>{{ t.apps.heading }}</h2>
+  <div class="cards">{% for x in all.apps %}
+    {% include home/card.html p=x sizes="(max-width:640px) 92vw, (max-width:1160px) 46vw, 270px" %}{% endfor %}
+  </div>
+  <details class="more"><summary>{{ t.apps.more }} ({{ all.apps_more.size }})</summary>
+  <ul class="rows">{% for x in all.apps_more %}
+    {% include home/row.html p=x h=3 %}{% endfor %}
+  </ul></details>
+</div></section>
+
+<section id="games" class="band tint"><div class="wrap">
+  <h2>{{ t.games.heading }}</h2>
+  <div class="cards three">{% for x in all.games %}
+    {% include home/card.html p=x sizes="(max-width:640px) 92vw, (max-width:980px) 46vw, 360px" %}{% endfor %}
+  </div>
+  <details class="more"><summary>{{ t.games.more }} ({{ all.games_more.size }})</summary>
+  <ul class="rows">{% for x in all.games_more %}
+    {% include home/row.html p=x h=3 %}{% endfor %}
+  </ul></details>
+</div></section>
+
+<section id="contact" class="band deep"><div class="wrap split">
+  <div>
+    <h2>{{ t.contact.heading }}</h2>
+    <p class="intro">{{ t.contact.body }}</p>
+  </div>
+  <div>
+    <div class="acts"><a class="btn" href="{{ mail_project }}">{{ t.contact.cta }}</a><a class="btn alt" href="{{ mail_demo }}">{{ t.contact.demo }}</a></div>
+    <dl class="ways">
+      <div><dt>{{ t.contact.email }}</dt><dd><a href="mailto:{{ mail }}" dir="ltr">{{ mail }}</a> <button type="button" id="copy" data-copy="{{ mail }}" data-done="{{ t.contact.copied }}">{{ t.contact.copy }}</button></dd></div>
+      <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/mohammad-al-safadi" dir="ltr">mohammad-al-safadi</a></dd></div>
+      <div><dt>GitHub</dt><dd><a href="https://github.com/mPhpMaster" dir="ltr">mPhpMaster</a></dd></div>
+      <div><dt>X</dt><dd><a href="https://x.com/mrhlack" dir="ltr">@mrhlack</a></dd></div>
+    </dl>
+    <p class="sr" role="status" id="status"></p>
+  </div>
+</div></section>
+</main>
+<footer class="deep"><div class="wrap">
+  <span>{{ t.footer.palestine }}</span>
+  <a href="/UnderZ/">{{ t.footer.docs }}</a>
+  <a href="https://github.com/mPhpMaster/mphpmaster.github.io">{{ t.footer.source }}</a>
+</div></footer>
+<script src="/assets/home/home.js" defer></script>
+</body>
+</html>
