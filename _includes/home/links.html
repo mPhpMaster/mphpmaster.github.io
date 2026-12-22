@@ -1,0 +1,1 @@
+<p class="links">{% for l in include.p.links %}{% assign key = l[0] %}<a href="{{ l[1] }}">{{ t.labels[key] }}<span class="sr"> {{ title }}</span></a>{% endfor %}</p>

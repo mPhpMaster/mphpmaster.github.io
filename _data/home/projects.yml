@@ -1,0 +1,256 @@
+# Every project on the homepage, grouped by section and in display order.
+# links: [label key from "labels" in en.yml / ar.yml, address]
+# image: file name in assets/home/img without the size, e.g. "diana" -> diana-560.webp, diana-1120.webp
+# image_per_language: true uses "<image>-en" and "<image>-ar"
+
+featured:
+  - name: ATS CV Studio
+    id: ats
+    image: ats
+    image_per_language: true
+    alt_en: "ATS CV Studio with a sample CV scoring 100 out of 100"
+    alt_ar: "استوديو السيرة الذاتية وفيه سيرة تجريبية تقييمها 100 من 100"
+    en: "Builds CVs that hiring software can read, and scores the one you already have. English and Arabic. The checks run on your own computer."
+    ar: "يبني سيرة ذاتية تقرؤها أنظمة التوظيف، ويقيّم سيرتك الحالية. بالعربية والإنجليزية، والفحص يتم على جهازك."
+    tech: "TypeScript, React, Electron"
+    links:
+      - [download, "https://github.com/mPhpMaster/ats-cv-studio/releases/latest"]
+      - [source, "https://github.com/mPhpMaster/ats-cv-studio"]
+  - name: AndroidDC
+    id: androiddc
+    image: androiddc
+    alt_en: "The AndroidDC window with its side navigation"
+    alt_ar: "نافذة AndroidDC وقائمتها الجانبية"
+    en: "Controls Android phones from one Windows window: screen mirroring, internet sharing, files, apps, messages and backups."
+    ar: "يتحكم بجوالات أندرويد من نافذة واحدة على ويندوز: عرض الشاشة ومشاركة الإنترنت والملفات والتطبيقات والرسائل والنسخ الاحتياطي."
+    tech: "PowerShell, WPF, C#, Java, adb"
+    links:
+      - [download, "https://github.com/mPhpMaster/androiddc/releases/latest"]
+      - [source, "https://github.com/mPhpMaster/androiddc"]
+  - name: EchoSub
+    id: echosub
+    image: echosub
+    alt_en: "English captions with their Arabic translation under each line"
+    alt_ar: "ترجمة إنجليزية وتحت كل سطر ترجمته العربية"
+    en: "Live translated captions for anything your PC plays. Recognizes almost 100 languages and runs on your own machine."
+    ar: "ترجمة مكتوبة ومباشرة لأي صوت يشتغل على جهازك. يتعرّف على قرابة 100 لغة ويعمل على جهازك نفسه."
+    tech: "Python, PySide6, faster-whisper, NLLB"
+    links:
+      - [download, "https://github.com/mPhpMaster/echo-sub/releases/latest"]
+      - [source, "https://github.com/mPhpMaster/echo-sub"]
+  - name: RAG AI Training
+    id: rag
+    en: "A knowledge base with a chatbot that answers only from your content and names its sources. English and Arabic."
+    ar: "قاعدة معرفة مع مساعد محادثة يجيب من محتواك فقط ويذكر مصادره. بالعربية والإنجليزية."
+    tech: "PHP, Laravel, PostgreSQL (pgvector), OpenAI"
+    links:
+      - [source, "https://github.com/mPhpMaster/rag-ai-training"]
+
+open_source:
+  - name: laravel-zatca
+    en: "QR codes for Saudi e-invoices (ZATCA), as text or an image."
+    ar: "رمز QR للفوترة الإلكترونية السعودية (زاتكا)، نصًا أو صورة."
+    tech: "PHP, Laravel"
+    links:
+      - [source, "https://github.com/mPhpMaster/laravel-zatca"]
+    installs: zatca_thousands
+  - name: laravel-nova-sanadwa-whatsapp
+    en: "WhatsApp in Laravel and Nova: notifications, templates, message log and conversations."
+    ar: "واتساب داخل Laravel وNova: إشعارات وقوالب وسجل رسائل ومحادثات."
+    tech: "PHP, Laravel, Nova"
+    links:
+      - [source, "https://github.com/mPhpMaster/laravel-nova-sanadwa-whatsapp"]
+  - name: laravel-builder-filter
+    en: "Builds Eloquent queries from API requests."
+    ar: "يبني استعلامات Eloquent من طلبات API."
+    tech: "PHP, Laravel"
+    links:
+      - [source, "https://github.com/mPhpMaster/laravel-builder-filter"]
+  - name: laravel-model-translation-helpers
+    en: "Helpers for translating Laravel models."
+    ar: "دوال تساعد على ترجمة نماذج Laravel."
+    tech: "PHP, Laravel"
+    links:
+      - [source, "https://github.com/mPhpMaster/laravel-model-translation-helpers"]
+  - name: laravel-helpers
+    en: "A collection of helper functions for Laravel apps."
+    ar: "مجموعة دوال مساعدة لتطبيقات Laravel."
+    tech: "PHP, Laravel"
+    links:
+      - [source, "https://github.com/mPhpMaster/laravel-helpers"]
+  - name: UnderZ
+    en: "A small JavaScript library with no dependencies."
+    ar: "مكتبة JavaScript صغيرة بلا اعتماديات."
+    tech: "JavaScript"
+    links:
+      - [docs, "/UnderZ/"]
+      - [source, "https://github.com/mPhpMaster/UnderZ"]
+
+apps:
+  - name: Prayer Times Break
+    name_ar: مواقيت الصلاة
+    image: prayer
+    image_per_language: true
+    alt_en: "Countdown to Maghrib and the day's prayer times"
+    alt_ar: "العدّ التنازلي لصلاة المغرب ومواقيت اليوم"
+    en: "Reminds you when prayer time comes, and can lock your browser tabs so you step away and pray. Free, in 11 languages, with no ads or tracking."
+    ar: "ينبّهك عند دخول وقت الصلاة، ويمكنه قفل تبويبات المتصفح لتقوم وتصلي. مجاني وبإحدى عشرة لغة، بلا إعلانات ولا تتبّع."
+    tech: "JavaScript, Java, PHP"
+    links:
+      - [chrome, "https://chromewebstore.google.com/detail/prayer-times-reminder/knahkbkmbjghaiillhngjbhoinmeegoc"]
+      - [play, "https://play.google.com/store/apps/details?id=com.mphpmaster.prayer"]
+      - [msstore, "https://apps.microsoft.com/detail/9PFTWDWLNL7C"]
+      - [web, "https://mphpmaster.github.io/prayer-times-reminder-chrome-ext/app/"]
+      - [source, "https://github.com/mPhpMaster/prayer-times-reminder-chrome-ext"]
+  - name: EchoSub Lens
+    image: lens
+    alt_en: "A comic panel in English beside its Arabic translation"
+    alt_ar: "لوحة قصة مصوّرة بالإنجليزية وبجانبها ترجمتها العربية"
+    en: "Translates the text on your screen in place, and also pictures, PDF and Word files."
+    ar: "يترجم النص الظاهر على الشاشة في مكانه، ويترجم الصور وملفات PDF وWord."
+    tech: "Python, PySide6, Windows OCR"
+    links:
+      - [download, "https://github.com/mPhpMaster/echo-sub-lens/releases/latest"]
+      - [source, "https://github.com/mPhpMaster/echo-sub-lens"]
+  - name: Diana Gaming Booster
+    image: diana
+    alt_en: "The Diana resource monitor with sample data"
+    alt_ar: "مراقب الموارد في Diana ببيانات تجريبية"
+    en: "Prepares Windows for a gaming session and shows what is using the processor, memory, graphics card and drives. It changes nothing until you ask, and can restore your settings."
+    ar: "يجهّز ويندوز لجلسة اللعب ويعرض ما يستهلك المعالج والذاكرة وكرت الشاشة والأقراص. لا يغيّر شيئًا إلا بطلبك، ويمكنه إعادة إعداداتك."
+    tech: "C#, .NET"
+    links:
+      - [download, "https://github.com/mPhpMaster/diana-gaming-booster/releases/latest"]
+      - [source, "https://github.com/mPhpMaster/diana-gaming-booster"]
+  - name: WinTop
+    image: wintop
+    alt_en: "The WinTop process table with sample data"
+    alt_ar: "جدول العمليات في WinTop ببيانات تجريبية"
+    en: "Shows which programs and users are using each drive, graphics card, processor and memory on Windows."
+    ar: "يعرض البرامج والمستخدمين الذين يستهلكون كل قرص وكرت شاشة والمعالج والذاكرة على ويندوز."
+    tech: "C#, .NET"
+    links:
+      - [download, "https://github.com/mPhpMaster/win-top-cs/releases/latest"]
+      - [source, "https://github.com/mPhpMaster/win-top-cs"]
+
+apps_more:
+  - name: Sayang Translate
+    en: "An Android chat translator for WhatsApp and Telegram that understands slang."
+    ar: "مترجم محادثات على أندرويد لواتساب وتيليجرام ويفهم العامية."
+    tech: "Kotlin, Gemini"
+    links:
+      - [download, "https://github.com/mPhpMaster/sayang-translate-public/releases/latest"]
+      - [source, "https://github.com/mPhpMaster/sayang-translate-public"]
+  - name: AIAgentDesk
+    en: "A Windows desktop chat for Claude, DeepSeek, Gemini and local models, with voice calls in Arabic and English."
+    ar: "محادثة على سطح مكتب ويندوز مع Claude وDeepSeek وGemini والنماذج المحلية، ومكالمات صوتية بالعربية والإنجليزية."
+    tech: "Python"
+    links:
+      - [download, "https://github.com/mPhpMaster/ai-agent-desk-py/releases/latest"]
+      - [source, "https://github.com/mPhpMaster/ai-agent-desk-py"]
+  - name: SteganographyPy
+    en: "Hides encrypted ZIP archives inside ordinary media files."
+    ar: "يخفي ملفات ZIP مشفّرة داخل ملفات وسائط عادية."
+    tech: "Python"
+    links:
+      - [download, "https://github.com/mPhpMaster/SteganographyPy/releases/latest"]
+      - [source, "https://github.com/mPhpMaster/SteganographyPy"]
+  - name: Duplicate File Finder
+    en: "Finds duplicate files by content, name or size and helps you remove them."
+    ar: "يجد الملفات المكررة حسب المحتوى أو الاسم أو الحجم ويساعدك على حذفها."
+    tech: "Python"
+    links:
+      - [download, "https://github.com/mPhpMaster/duplicate-finder-app/releases/latest"]
+      - [source, "https://github.com/mPhpMaster/duplicate-finder-app"]
+
+games:
+  - name: Wavebreak
+    image: wavebreak
+    image_per_language: true
+    alt_en: "A hero in a green field facing small monsters"
+    alt_ar: "قائمة اللعبة بالعربية وخلفها جزيرة وقت الغروب"
+    en: "A 3D survival game with six maps and online co-op for up to four on Steam. English and Arabic."
+    ar: "لعبة نجاة ثلاثية الأبعاد بست خرائط ولعب جماعي حتى أربعة لاعبين على Steam. بالعربية والإنجليزية."
+    tech: "C#, Godot"
+    links:
+      - [download, "https://github.com/mPhpMaster/wavebreak-godot-game/releases/latest"]
+      - [source, "https://github.com/mPhpMaster/wavebreak-godot-game"]
+  - name: Guess the Language
+    image: quiz
+    alt_en: "A code snippet with six languages to choose from"
+    alt_ar: "مقطع كود وستة خيارات للغة البرمجة"
+    en: "Read a code snippet and name the language before time runs out. For Windows, the web and Discord."
+    ar: "اقرأ مقطع كود وخمّن لغته قبل انتهاء الوقت. على ويندوز والويب وديسكورد."
+    tech: "JavaScript, Electron, Supabase"
+    links:
+      - [download, "https://github.com/mPhpMaster/guess-the-language/releases/latest"]
+      - [source, "https://github.com/mPhpMaster/guess-the-language"]
+  - name: Game Forge
+    image: forge
+    alt_en: "The Game Forge library with two generated games"
+    alt_ar: "مكتبة Game Forge وفيها لعبتان مولّدتان"
+    en: "Press one button and an AI designs, builds and tests a new browser game."
+    ar: "زر واحد، والذكاء الاصطناعي يصمم لعبة متصفح جديدة ويبنيها ويختبرها."
+    tech: "Claude, Gemini, ChatGPT, Ollama"
+    links:
+      - [download, "https://github.com/mPhpMaster/game-forge-releases/releases/latest"]
+
+games_more:
+  - name: Wavebreak 2
+    en: "A second 3D survival game, for Windows and Android."
+    ar: "لعبة نجاة ثانية ثلاثية الأبعاد لويندوز وأندرويد."
+    tech: "Godot"
+    links:
+      - [download, "https://github.com/mPhpMaster/wavebreak-2-releases/releases/latest"]
+  - name: Maqlab
+    name_ar: مقلب
+    en: "A party game everyone plays from their own phone."
+    ar: "لعبة جماعية يلعبها كل واحد من جواله."
+    tech: "JavaScript, Socket.IO"
+    links:
+      - [source, "https://github.com/mPhpMaster/maqlab"]
+  - name: LetterUp
+    en: "A Discord word game: human, animal, plant, object."
+    ar: "لعبة كلمات على ديسكورد: إنسان، حيوان، نبات، جماد."
+    tech: "TypeScript, Next.js, Supabase"
+    links:
+      - [source, "https://github.com/mPhpMaster/letterup"]
+  - name: MTO
+    en: "An Arabic strategy card game."
+    ar: "لعبة بطاقات استراتيجية بالعربية."
+    tech: "TypeScript, Next.js, Three.js"
+    links:
+      - [source, "https://github.com/mPhpMaster/mto-game"]
+  - name: Pronunciation Challenge
+    en: "Say each picture in time with the beat."
+    ar: "انطق اسم كل صورة على الإيقاع."
+    tech: "TypeScript, Next.js"
+    links:
+      - [source, "https://github.com/mPhpMaster/pronunciation-challenge"]
+  - name: What2Watch
+    name_ar: وش أشاهد؟
+    en: "Five questions, then something to watch on Shahid or Netflix."
+    ar: "خمسة أسئلة ثم ترشيح لما تشاهده على شاهد أو نتفليكس."
+    tech: "TypeScript, Next.js"
+    links:
+      - [source, "https://github.com/mPhpMaster/what-to-watch"]
+  - name: Laundry management
+    name_ar: نظام إدارة مغاسل
+    en: "Point of sale, orders, customers and staff for a laundry."
+    ar: "نقطة بيع وطلبات وعملاء وموظفون لمغسلة ملابس."
+    tech: "TypeScript, React, Express"
+    links:
+      - [source, "https://github.com/mPhpMaster/laundry-system-2"]
+  - name: FriendsInVoice
+    en: "A Vencord plugin that shows which Discord voice rooms your friends are in."
+    ar: "إضافة Vencord تعرض غرف ديسكورد الصوتية التي فيها أصدقاؤك."
+    tech: "JavaScript"
+    links:
+      - [source, "https://github.com/mPhpMaster/FriendsInVoice"]
+  - name: Pixel Pets
+    en: "Pixel-art pets that follow the cursor on any web page."
+    ar: "حيوانات بكسل تتبع المؤشر في أي صفحة ويب."
+    tech: "JavaScript, Python"
+    links:
+      - [demo, "https://mphpmaster.github.io/pixel-pets/"]
+      - [source, "https://github.com/mPhpMaster/pixel-pets"]

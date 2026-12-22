@@ -1,0 +1,128 @@
+# English text of the homepage. ar.yml has the same keys in Arabic.
+name: Mohammad Al-Safadi
+other_name: محمد الصفدي
+role: Senior Full-Stack Developer & Software Consultant
+title: Mohammad Al-Safadi | Senior Full-Stack Developer & Software Consultant
+description: Full-stack developer and software consultant in Saudi Arabia with over 15 years of experience. I extend existing business systems with new features, integrations and AI.
+og_alt: Mohammad Al-Safadi, Senior Full-Stack Developer and Software Consultant
+skip: Skip to content
+nav_label: Main
+menu: Menu
+theme_dark: Dark mode
+theme_light: Light mode
+nav:
+  - [about, About]
+  - [services, Services]
+  - [projects, Projects]
+  - [expertise, Expertise]
+  - [open-source, Open source]
+  - [apps, Apps]
+  - [games, Games]
+  - [contact, Contact]
+
+hero:
+  facts: Over 15 years building software. Based in Saudi Arabia, working in Arabic and English.
+  lead: I add features, integrations and AI to the systems companies already run, so they can move forward without rebuilding from scratch.
+  cta: Discuss your project
+  cta2: See my work
+  pets_hide: Hide the pets
+  pets_show: Show the pets
+  pets_from: from my Pixel Pets project
+
+about:
+  heading: About me
+  body:
+    - Most companies don't need a new system. They need the one they have to do more, run faster, or connect to something else. That is the work I do most. I read the code that is already there, find what limits it, and extend it without stopping the business that depends on it.
+    - In more than 15 years I have worked across the whole stack, from databases and APIs to web interfaces, desktop programs and mobile apps. I also work with AI, cybersecurity and networking, so I can see how a change in one part affects the rest.
+    - I publish much of my work as open source. You can read my code before you hire me.
+
+services:
+  heading: What I can do for your company
+  items:
+    - [Improve the system you have, "New features, fixes and upgrades for your current web application, without starting over."]
+    - [Add AI to your application, "Let your team ask questions and get answers from your own data, inside the software they already use."]
+    - [Management systems and dashboards, "Orders, customers, staff and reports in one place, with the right access for each person."]
+    - [Automate repeated work, "Reports, notifications and routine data entry that run by themselves."]
+    - [Connect your systems, "APIs and integrations with outside services, such as WhatsApp messaging and e-invoicing."]
+    - ["Desktop, mobile and custom tools", "Windows programs, Android apps and small tools made for one specific job."]
+    - ["Code, speed and security review", "I find what is slow, risky or hard to maintain, then fix it or give you a clear list."]
+    - [Technical consulting, "Help with choosing an approach, planning the work, or judging a proposal before you pay for it."]
+  cta_text: Not sure which one you need? Describe the problem and I'll tell you what I would do.
+  cta: Discuss your project
+
+aichat:
+  tagline: Add an AI conversation to the application your company already uses.
+  body: Your users ask in plain language. AI Chat looks up the data, summarizes reports and carries out the actions you support, always within the permissions you set.
+  points:
+    - Works inside your current application
+    - You decide what each role can see and do
+    - Arabic and English interface
+  cta: Request a demo
+  subject: AI Chat demo request
+  message: "Hello Mohammad,\n\nI would like a demo of AI Chat.\n\nCompany:\nOur current application:\nWhat we want users to ask or do:\n"
+  video: AI Chat promo video, 40 seconds, English
+  before: Before
+  before_text: Open Orders, choose a status, choose a payment method, apply the filters, then read the table.
+  before_alt: An orders page with a sidebar, four filters and a table of 12 pending orders
+  after: After
+  after_text: "Ask “How many orders are still pending?” and read the answer: “12 orders are still pending.”"
+  after_alt: The AI Chat window answering how many orders are still pending
+  note: Demo store with sample data.
+
+projects:
+  heading: Featured projects
+  tech_label: Built with
+expertise:
+  heading: Technical expertise
+  groups:
+    - [Backend, "PHP, Laravel, Laravel Nova, Node.js, Python, Java, C#/.NET"]
+    - [Frontend, "JavaScript, TypeScript, Vue, Nuxt, React, Angular, HTML, CSS"]
+    - [Artificial intelligence, "LLM integration, AI agents, RAG, local AI, AI-powered automation"]
+    - [Databases, "SQL, NoSQL, MySQL, PostgreSQL, SQLite"]
+    - [Desktop, "C#, .NET, C++, Python, PowerShell"]
+    - [Architecture, "REST APIs, SDKs, design patterns, software architecture"]
+    - [Security and networks, "Cybersecurity, network engineering"]
+    - [Also, "Mobile development, game development, developer tools"]
+open_source:
+  heading: Open source and GitHub
+  intro: I maintain Laravel packages and developer tools that anyone can read, use and improve.
+  stats:
+    repos: public repositories
+    packages: Composer packages
+    installs: package installs
+    contributions: GitHub contributions in the past year
+  thousand: k
+  updated: Figures from GitHub and Packagist, updated
+  installs: installs
+  github: See my GitHub
+  packagist: Packages on Packagist
+apps:
+  heading: Desktop and mobile apps
+  more: More apps
+games:
+  heading: Games and other projects
+  more: More games and projects
+contact:
+  heading: Tell me what you want to build or fix
+  body: Write a few lines about your company and the problem. I'll reply by email with questions or a suggested next step.
+  cta: Discuss your project
+  demo: Request an AI Chat demo
+  copy: Copy email address
+  copied: Email address copied
+  email: Email
+  subject: Project inquiry
+  message: "Hello Mohammad,\n\nCompany:\nWhat we use today:\nWhat we want to build or improve:\n"
+footer:
+  palestine: I stand with Palestine 🍉
+  source: Source of this page
+  docs: UnderZ documentation
+labels:
+  source: Source code
+  download: Download
+  release: Downloads
+  demo: Live demo
+  chrome: Chrome
+  play: Google Play
+  msstore: Microsoft Store
+  web: Open in browser
+  docs: Documentation

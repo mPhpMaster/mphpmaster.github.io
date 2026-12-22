@@ -1,0 +1,13 @@
+{%- assign p = include.p -%}{%- assign title = p.name -%}{%- if lang == 'ar' and p.name_ar %}{% assign title = p.name_ar %}{% endif -%}
+{%- assign alt = p.alt_en -%}{%- if lang == 'ar' %}{% assign alt = p.alt_ar %}{% endif -%}
+<article class="card"{% if p.id %} id="{{ p.id }}"{% endif %}>
+{%- if p.image -%}{%- assign img = p.image -%}{%- if p.image_per_language %}{% assign img = p.image | append: '-' | append: lang %}{% endif %}
+  <img src="/assets/home/img/{{ img }}-560.webp" srcset="/assets/home/img/{{ img }}-560.webp 560w, /assets/home/img/{{ img }}-1120.webp 1120w" sizes="{{ include.sizes }}" width="560" height="350" loading="lazy" decoding="async" alt="{{ alt }}">
+{%- endif %}
+  <div>
+    <h3>{{ title }}</h3>
+    <p>{{ p[lang] }}</p>
+    <p class="tech"><span class="sr">{{ t.projects.tech_label }}: </span><bdi>{{ p.tech }}</bdi></p>
+    {% include home/links.html p=p %}
+  </div>
+</article>

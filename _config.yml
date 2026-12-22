@@ -23,3 +23,12 @@ repository: 'mPhpMaster/UnderZ'
 
 collections:
   - UnderZ
+
+# Files that are not part of the published site.
+exclude:
+  - scripts
+  - vendor
+  - node_modules
+  - Gemfile
+  - Gemfile.lock
+  - .sass-cache
