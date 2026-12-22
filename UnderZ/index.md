@@ -17,13 +17,13 @@ layout: UnderZ
 
 # Links:
 
-* [Getting Started](http://underz.hlack.net/UnderZ/Getting_Started)
+* [Getting Started](/UnderZ/Getting_Started)
 
 * [Library Page](https://github.com/mPhpMaster/UnderZ)
 
-* [Features Page](http://underz.hlack.net/UnderZ/Features)
+* [Features Page](/UnderZ/Features)
 
-* [Syntax Page](http://underz.hlack.net/UnderZ/Syntax)
+* [Syntax Page](/UnderZ/Syntax)
 
 
 ***
