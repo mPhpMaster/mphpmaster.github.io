@@ -134,6 +134,14 @@ apps:
       - [source, "https://github.com/mPhpMaster/win-top-cs"]
 
 apps_more:
+  - name: PC Butler
+    role: contributor
+    en: "A Windows program that sorts files, cleans up and speeds up the PC. It belongs to hmodymac8-droid, and I contributed to its development."
+    ar: "برنامج ويندوز يرتّب الملفات وينظّف الجهاز ويسرّعه. صاحبه hmodymac8-droid، وساهمت في تطويره."
+    tech: "C#, .NET, WPF"
+    links:
+      - [download, "https://github.com/hmodymac8-droid/PC-Butler/releases/latest"]
+      - [repository, "https://github.com/hmodymac8-droid/PC-Butler"]
   - name: Sayang Translate
     en: "An Android chat translator for WhatsApp and Telegram that understands slang."
     ar: "مترجم محادثات على أندرويد لواتساب وتيليجرام ويفهم العامية."

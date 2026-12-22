@@ -1,6 +1,6 @@
 {%- assign p = include.p -%}{%- assign title = p.name -%}{%- if lang == 'ar' and p.name_ar %}{% assign title = p.name_ar %}{% endif -%}
 <li>
-  <h{{ include.h }}><bdi>{{ title }}</bdi>{% if p.installs %} <span class="count">{{ site.data.stats[p.installs] }}{{ t.open_source.thousand }} {{ t.open_source.installs }}</span>{% endif %}</h{{ include.h }}>
+  <h{{ include.h }}><bdi>{{ title }}</bdi>{% if p.installs %} <span class="count">{{ site.data.stats[p.installs] }}{{ t.open_source.thousand }} {{ t.open_source.installs }}</span>{% endif %}{% if p.role == "contributor" %} <span class="count">{{ t.apps.contributor }}</span>{% endif %}</h{{ include.h }}>
   <p>{{ p[lang] }}</p>
   <p class="tech"><span class="sr">{{ t.projects.tech_label }}: </span><bdi>{{ p.tech }}</bdi></p>
   {% include home/links.html p=p %}
