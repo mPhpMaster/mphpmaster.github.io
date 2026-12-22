@@ -35,7 +35,7 @@ GitHub pauses scheduled workflows after 60 days without activity in the reposito
 
 ## Run it locally
 
-You need Ruby 3.1 and Bundler.
+You need Ruby 3.3 and Bundler. The versions installed locally are not saved in the repository; GitHub builds with its own.
 
 ```sh
 bundle install

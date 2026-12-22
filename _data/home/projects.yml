@@ -19,8 +19,8 @@ featured:
   - name: AndroidDC
     id: androiddc
     image: androiddc
-    alt_en: "The AndroidDC window with its side navigation"
-    alt_ar: "نافذة AndroidDC وقائمتها الجانبية"
+    alt_en: "AndroidDC showing a connected phone with its battery, temperature and memory"
+    alt_ar: "برنامج AndroidDC يعرض جوالًا متصلًا وبطاريته وحرارته وذاكرته"
     en: "Controls Android phones from one Windows window: screen mirroring, internet sharing, files, apps, messages and backups."
     ar: "يتحكم بجوالات أندرويد من نافذة واحدة على ويندوز: عرض الشاشة ومشاركة الإنترنت والملفات والتطبيقات والرسائل والنسخ الاحتياطي."
     tech: "PowerShell, WPF, C#, Java, adb"

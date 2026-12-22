@@ -11,24 +11,16 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
-
     steps:
-    - uses: actions/checkout@v4
-    
-    - name: Setup Ruby
-      uses: ruby/setup-ruby@v1
-      with:
-        ruby-version: '3.1'
-        bundler-cache: true
-    
-    - name: Install Nokogiri Dependencies
-      run: |
-        sudo apt-get update
-        sudo apt-get install -y build-essential patch ruby-dev zlib1g-dev liblzma-dev
-    
-    - name: Build Jekyll site
-      run: |
-        bundle install
-        bundle exec jekyll build --future
-      env:
-        JEKYLL_ENV: production
+      - uses: actions/checkout@v4
+      # The same builder that pages.yml publishes with
+      - name: Build Jekyll site
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./
+          destination: ./_site
+      - name: Check that the main pages were built
+        run: |
+          for page in index.html ar/index.html UnderZ/index.html UnderZ/Getting_Started.html sitemap.xml robots.txt; do
+            test -s "_site/$page" || { echo "::error::$page is missing"; exit 1; }
+          done

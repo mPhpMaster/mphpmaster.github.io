@@ -1,5 +1,5 @@
 {%- assign lang = page.lang -%}{%- assign t = site.data.home[lang] -%}{%- assign all = site.data.home.projects -%}{%- assign stats = site.data.stats -%}
-{%- assign base = 'https://mphpmaster.github.io' -%}{%- assign mail = 'mPhpMaster@gmail.com' -%}
+{%- assign base = 'https://mphpmaster.github.io' -%}{%- assign mail = 'mfahadalsafadi@gmail.com' -%}
 {%- capture mail_project -%}mailto:{{ mail }}?subject={{ t.contact.subject | uri_escape }}&amp;body={{ t.contact.message | uri_escape }}{%- endcapture -%}
 {%- capture mail_demo -%}mailto:{{ mail }}?subject={{ t.aichat.subject | uri_escape }}&amp;body={{ t.aichat.message | uri_escape }}{%- endcapture -%}
 <!DOCTYPE html>
@@ -25,7 +25,6 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="{{ t.og_alt | escape }}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:site" content="@mrhlack">
 <meta name="theme-color" content="#ffd02e">
 <link rel="icon" href="/assets/home/icon.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/home/readex-{% if lang == 'ar' %}arabic{% else %}latin{% endif %}.woff2" as="font" type="font/woff2" crossorigin>
@@ -37,7 +36,7 @@ try{const s=localStorage.getItem('theme');if(s==='dark'||s==='light')d.dataset.t
 if(location.pathname==='/'&&location.hash==='#ar')location.replace('/ar/')}
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Mohammad Al-Safadi","alternateName":["محمد الصفدي","mPhpMaster","hlaCk"],"jobTitle":"Senior Full-Stack Developer & Software Consultant","description":{{ t.description | jsonify }},"url":"{{ base }}/","address":{"@type":"PostalAddress","addressCountry":"SA"},"knowsLanguage":["ar","en"],"knowsAbout":["Web development","Laravel","PHP","Artificial intelligence integration","Software architecture","Databases","Cybersecurity","Computer networking"],"sameAs":["https://github.com/mPhpMaster","https://www.linkedin.com/in/mohammad-al-safadi","https://x.com/mrhlack","https://packagist.org/packages/mphpmaster/"]}
+{"@context":"https://schema.org","@type":"Person","name":"Mohammad Al-Safadi","alternateName":["محمد الصفدي","mPhpMaster","hlaCk"],"jobTitle":"Senior Full-Stack Developer & Software Consultant","description":{{ t.description | jsonify }},"url":"{{ base }}/","address":{"@type":"PostalAddress","addressCountry":"SA"},"knowsLanguage":["ar","en"],"knowsAbout":["Web development","Laravel","PHP","Artificial intelligence integration","Software architecture","Databases","Cybersecurity","Computer networking"],"sameAs":["https://github.com/mPhpMaster","https://www.linkedin.com/in/mohammad-al-safadi","https://packagist.org/packages/mphpmaster/"]}
 </script>
 </head>
 <body>
@@ -68,7 +67,7 @@ if(location.pathname==='/'&&location.hash==='#ar')location.replace('/ar/')}
     <div>
       <p class="lead">{{ t.hero.lead }}</p>
       <div class="acts"><a class="btn" href="{{ mail_project }}">{{ t.hero.cta }}</a><a class="btn alt" href="#projects">{{ t.hero.cta2 }}</a></div>
-      <p class="links"><a href="https://github.com/mPhpMaster">GitHub</a><a href="https://www.linkedin.com/in/mohammad-al-safadi">LinkedIn</a><a href="https://x.com/mrhlack">X</a><a href="mailto:{{ mail }}" dir="ltr">{{ mail }}</a></p>
+      <p class="links"><a href="https://github.com/mPhpMaster">GitHub</a><a href="https://www.linkedin.com/in/mohammad-al-safadi">LinkedIn</a><a href="mailto:{{ mail }}" dir="ltr">{{ mail }}</a></p>
     </div>
   </div>
   <div class="stage" id="stage" data-lang="{{ lang }}"></div>
@@ -169,9 +168,10 @@ if(location.pathname==='/'&&location.hash==='#ar')location.replace('/ar/')}
     <div class="acts"><a class="btn" href="{{ mail_project }}">{{ t.contact.cta }}</a><a class="btn alt" href="{{ mail_demo }}">{{ t.contact.demo }}</a></div>
     <dl class="ways">
       <div><dt>{{ t.contact.email }}</dt><dd><a href="mailto:{{ mail }}" dir="ltr">{{ mail }}</a> <button type="button" id="copy" data-copy="{{ mail }}" data-done="{{ t.contact.copied }}">{{ t.contact.copy }}</button></dd></div>
+      <div><dt>{{ t.contact.phone }}</dt><dd><a href="tel:+966546766699" dir="ltr">+966 54 676 6699</a></dd></div>
       <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/mohammad-al-safadi" dir="ltr">mohammad-al-safadi</a></dd></div>
       <div><dt>GitHub</dt><dd><a href="https://github.com/mPhpMaster" dir="ltr">mPhpMaster</a></dd></div>
-      <div><dt>X</dt><dd><a href="https://x.com/mrhlack" dir="ltr">@mrhlack</a></dd></div>
+      <div><dt>Discord</dt><dd><b dir="ltr">alhlack</b></dd></div>
     </dl>
     <p class="sr" role="status" id="status"></p>
   </div>

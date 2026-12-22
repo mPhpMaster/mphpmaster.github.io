@@ -110,6 +110,7 @@ contact:
   copy: Copy email address
   copied: Email address copied
   email: Email
+  phone: Phone
   subject: Project inquiry
   message: "Hello Mohammad,\n\nCompany:\nWhat we use today:\nWhat we want to build or improve:\n"
 footer:

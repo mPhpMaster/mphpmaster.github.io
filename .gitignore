@@ -6,3 +6,5 @@ _includes/keys.php
 .idea/workspace.xml
 vendor/bundle
 .sass-cache/
+Gemfile.lock
+.bundle/
