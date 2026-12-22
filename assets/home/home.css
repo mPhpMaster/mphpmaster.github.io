@@ -48,7 +48,7 @@ img,video{display:block;width:100%;height:auto}
 .theme svg{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
 .menu,.theme .sun{display:none}
 .is-dark .theme .sun{display:block}.is-dark .theme .moon{display:none}
-@media(max-width:1080px){
+@media(max-width:1180px){
   .bar .wrap{flex-wrap:wrap;padding-block:10px}.tools{margin-inline-start:0}
   .bar nav{order:9;width:100%;flex-wrap:wrap;margin:0;padding-bottom:12px}
   .js .menu{display:inline-flex;margin-inline-start:auto}
@@ -110,6 +110,10 @@ html:not(.js) .ground button,html:not(.js) #copy{display:none}
 .rows h3{font-size:17.5px;overflow-wrap:anywhere}.count{font-weight:400;font-size:14.5px;white-space:nowrap}
 .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px clamp(20px,3vw,40px);margin-top:32px}
 .stats div{display:flex;flex-direction:column-reverse;justify-content:flex-end}.stats dd{font-size:clamp(30px,3.8vw,44px);font-weight:700;line-height:1.2}
+
+/* ---- Resume */
+.jobs li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 20px;padding-block:14px;border-top:1px solid var(--line)}.jobs li:first-child{border-top:0;padding-top:4px}
+.jobs h3{font-size:18.5px}.jobs p{color:var(--soft)}.jobs .when{grid-column:2;grid-row:1}
 
 /* ---- Contact, footer */
 #contact .acts{margin-top:0}

@@ -18,6 +18,7 @@ nav:
   - [open-source, Open source]
   - [apps, Apps]
   - [games, Games]
+  - [resume, Resume]
   - [contact, Contact]
 
 hero:
@@ -99,9 +100,22 @@ open_source:
 apps:
   heading: Desktop and mobile apps
   more: More apps
+  contributor: Contributor
 games:
   heading: Games and other projects
   more: More games and projects
+resume:
+  heading: Resume
+  intro: My work history since 2007 is in the full CV.
+  file: EN
+  download: Download CV (PDF)
+  other: "Arabic version"
+  other_file: AR
+  jobs:
+    - [Code Auditor, Dafa, 2023 – present]
+    - [Team Lead, Dafa, 2021 – 2023]
+    - [IT Manager, Advanced Data, "2021"]
+    - [Programmer, banantec, 2019 – 2021]
 contact:
   heading: Tell me what you want to build or fix
   body: Write a few lines about your company and the problem. I'll reply by email with questions or a suggested next step.
@@ -119,6 +133,7 @@ footer:
   docs: UnderZ documentation
 labels:
   source: Source code
+  repository: Repository
   download: Download
   release: Downloads
   demo: Live demo

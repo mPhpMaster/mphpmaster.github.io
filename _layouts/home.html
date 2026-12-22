@@ -159,6 +159,17 @@ if(location.pathname==='/'&&location.hash==='#ar')location.replace('/ar/')}
   </ul></details>
 </div></section>
 
+<section id="resume" class="band"><div class="wrap split">
+  <div>
+    <h2>{{ t.resume.heading }}</h2>
+    <p class="intro">{{ t.resume.intro }}</p>
+    <div class="acts"><a class="btn" href="/assets/cv/Mohammad-Al-Safadi-CV-{{ t.resume.file }}.pdf">{{ t.resume.download }}</a><a class="btn alt" href="/assets/cv/Mohammad-Al-Safadi-CV-{{ t.resume.other_file }}.pdf">{{ t.resume.other }}</a></div>
+  </div>
+  <ul class="jobs">{% for j in t.resume.jobs %}
+    <li><h3>{{ j[0] }}</h3><p><bdi>{{ j[1] }}</bdi></p><p class="when">{{ j[2] }}</p></li>{% endfor %}
+  </ul>
+</div></section>
+
 <section id="contact" class="band deep"><div class="wrap split">
   <div>
     <h2>{{ t.contact.heading }}</h2>

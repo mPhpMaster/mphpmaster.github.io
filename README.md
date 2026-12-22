@@ -25,6 +25,8 @@ Put quotes around any text in the data files that contains a comma or a colon.
 
 **Images.** Save each project image twice as WebP in `assets/home/img/`, 560 and 1120 pixels wide, with a 16:10 shape: `name-560.webp` and `name-1120.webp`. Then set `image: name`. For separate English and Arabic screenshots, name them `name-en-…` and `name-ar-…` and set `image_per_language: true`.
 
+**CV.** The PDFs are in `assets/cv/`. To change them, edit `scripts/cv/cv-en.html` and `cv-ar.html`, open each in Chrome, and print to PDF with the same file name (A4, headers and footers off, background graphics on). The short list on the homepage is `resume` in the two text files.
+
 **Do not add an `index.md`** next to `index.html`. Both build to the same address.
 
 ## The numbers from GitHub and Packagist
