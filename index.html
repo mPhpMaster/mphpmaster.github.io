@@ -1,6 +1,349 @@
----
-layout: UnderZ
----
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mohammad Al-Safadi</title>
+<meta name="description" content="Mohammad Al-Safadi, software developer in Saudi Arabia. Laravel packages, Windows tools, Android apps and games, in Arabic and English.">
+<meta property="og:title" content="Mohammad Al-Safadi">
+<meta property="og:description" content="Laravel packages, Windows tools, Android apps and games, in Arabic and English.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mphpmaster.github.io/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8' shape-rendering='crispEdges'><path fill='%23ffd02e' d='M0 0h8v8H0z'/><path fill='%23123338' d='M1 2h1v4H1zM6 2h1v4H6zM2 3h1v1H2zM5 3h1v1H5zM3 4h2v1H3z'/></svg>">
+<script>
+// English is the default. #ar in the address, or an earlier choice, opens Arabic.
+{let l=location.hash.slice(1);if(l!=='ar'&&l!=='en'){try{l=localStorage.getItem('lang')}catch(e){}}
+if(l==='ar'){document.documentElement.lang='ar';document.documentElement.dir='rtl'}}
+</script>
+<link rel="preload" href="assets/home/handjet-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Handjet";src:url(assets/home/handjet-latin.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Handjet";src:url(assets/home/handjet-arabic.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+FB50-FDFF,U+FE70-FEFC}
+@font-face{font-family:"Readex Pro";src:url(assets/home/readex-latin.woff2) format("woff2");font-weight:160 700;font-display:swap}
+@font-face{font-family:"Readex Pro";src:url(assets/home/readex-arabic.woff2) format("woff2");font-weight:160 700;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+FB50-FDFF,U+FE70-FEFC}
+:root{color-scheme:light dark;
+--bg:light-dark(#fff,#0b1719);--ink:light-dark(#12282b,#e9f2f1);--soft:light-dark(#4a6265,#a3b9ba);--line:light-dark(#cfdcdc,#28454a);
+--sun:light-dark(#ffd02e,#123a40);--on-sun:light-dark(#12282b,#ffd95c);--sun-text:light-dark(#12282b,#e9f2f1);
+--deep:light-dark(#0f3f46,#0a2a2f);--fill:light-dark(#12282b,#ffd02e);--on-fill:light-dark(#fff,#12282b);--link:light-dark(#b8340c,#ff9a6b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 "Readex Pro",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Handjet,"Readex Pro",sans-serif;font-weight:700;line-height:1;margin:0;text-wrap:balance}
+h2{font-size:clamp(44px,6vw,68px)}h3{font-size:34px}
+p{margin:0;max-width:60ch}a{color:inherit;text-underline-offset:.2em}img{display:block;width:100%;height:auto}
+.wrap{max-width:1200px;margin-inline:auto;padding-inline:clamp(18px,4vw,40px)}
+.band{padding-block:clamp(56px,8vw,104px)}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:8px 20px;background:var(--fill);color:var(--on-fill);border:2px solid var(--fill);text-decoration:none;font:600 16px/1.3 "Readex Pro",sans-serif;cursor:pointer}
+.btn.alt{background:transparent;color:inherit;border-color:currentColor}
+.btn:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
 
-<META HTTP-EQUIV="Refresh" CONTENT="0; URL=UnderZ/Getting_Started">
+<style>
+.hero{background:var(--sun);color:var(--sun-text);display:flex;flex-direction:column;min-height:min(100svh,860px)}
+.top{display:flex;align-items:center;gap:8px 24px;padding-block:18px;width:100%}
+.top nav{display:flex;flex-wrap:wrap;gap:4px 22px;margin-inline-end:auto}
+.top nav a{min-height:44px;display:flex;align-items:center;text-decoration:none}.top nav a:hover{text-decoration:underline}
+.intro{margin-block:auto;padding-block:36px 24px;width:100%}
+h1{font-size:clamp(68px,12.2vw,160px);line-height:.82;color:var(--on-sun);letter-spacing:-.01em}
+/* The pixel font draws the Arabic "ح" too much like "ع", so the Arabic name is its own pixel drawing. */
+[lang=ar] h1{font-size:0;width:min(100%,960px);aspect-ratio:185/36;background:var(--on-sun);-webkit-mask:url(assets/home/name-ar.svg) center/100% 100% no-repeat;mask:url(assets/home/name-ar.svg) center/100% 100% no-repeat}
+.intro p{font-size:clamp(18px,2vw,23px);line-height:1.55;margin-top:26px;max-width:44ch}
+.stage{position:relative;height:178px;direction:ltr;overflow:hidden;background:linear-gradient(var(--deep),var(--deep)) bottom/100% 46px no-repeat}
+.stage::before{content:"";position:absolute;inset:auto 0 46px;height:8px;background:repeating-linear-gradient(90deg,var(--deep) 0 8px,transparent 8px 24px,var(--deep) 24px 40px,transparent 40px 48px)}
+.pet{position:absolute;bottom:38px;left:0;width:80px;height:80px;padding:0;border:0;background:none;cursor:pointer;will-change:transform}
+.pet canvas{width:100%;height:100%;image-rendering:pixelated;display:block}
+.say{position:absolute;bottom:84px;left:50%;translate:-50% 0;background:#fff;color:#12282b;border:3px solid #12282b;padding:2px 10px;font:500 20px/1.3 Handjet,sans-serif;white-space:nowrap}
+.say:empty{display:none}
+.hint{position:absolute;bottom:9px;inset-inline:0;text-align:center;color:#fff;font-size:15px;max-width:none}
+[lang=ar] .hint{direction:rtl}
+@media(max-width:640px){.top{gap:10px}.top .btn{padding-inline:12px;font-size:15px}.top nav a{font-size:14px}.top nav{gap:0 12px;flex-wrap:nowrap}.hint{font-size:13px}.pet{width:64px;height:64px}.say{bottom:68px}.stage{height:156px}.hero{min-height:min(92svh,760px)}}
+</style>
+<header class="hero">
+  <div class="wrap top">
+    <nav aria-label="Sections" data-ar-label="الأقسام">
+      <a href="#tools" data-ar="الأدوات">Tools</a>
+      <a href="#games" data-ar="الألعاب">Games</a>
+      <a href="#laravel">Laravel</a>
+      <a href="#contact" data-ar="تواصل">Contact</a>
+    </nav>
+    <button class="btn alt" id="lang" type="button" lang="ar">العربية</button>
+  </div>
+  <div class="wrap intro">
+    <h1 data-ar="محمد الصفدي">Mohammad Al-Safadi</h1>
+    <p data-ar="مطوّر برمجيات من السعودية. سنوات مع PHP وLaravel، واليوم أبني أيضًا برامج ويندوز وتطبيقات أندرويد وألعابًا، بالعربية والإنجليزية.">Software developer in Saudi Arabia. Years of PHP and Laravel, and now Windows tools, Android apps and games too, in Arabic and English.</p>
+    <div class="acts">
+      <a class="btn" href="https://github.com/mPhpMaster" data-ar="حسابي على GitHub">See my GitHub</a>
+      <a class="btn alt" href="mailto:mPhpMaster@gmail.com" data-ar="راسلني">Email me</a>
+    </div>
+  </div>
+  <div class="stage" id="stage"><p class="hint"><a href="https://mphpmaster.github.io/pixel-pets/" data-ar="اضغط على أي حيوان. كلهم من مشروعي Pixel Pets">Click a pet. They come from my Pixel Pets project</a></p></div>
+</header>
 
+<main>
+<style>
+.echo{background:var(--deep);color:#fff}
+.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);align-items:center}
+.two p{margin-top:18px}
+.echo .btn{background:#ffd02e;border-color:#ffd02e;color:#12282b}.echo .btn.alt{background:none;border-color:#fff;color:#fff}
+.caps{background:#041518;padding:clamp(20px,3.4vw,40px);display:grid;gap:22px;text-align:center;margin:0}
+.caps div{display:grid;gap:4px}.caps span{font-size:clamp(15px,1.7vw,19px);line-height:1.4}.caps span,.caps b{text-wrap:balance}.caps b{font-size:clamp(20px,2.3vw,27px);line-height:1.5;font-weight:600}
+.caps .b{color:#7fdcf5}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,72px);margin-top:clamp(44px,6vw,80px);align-items:center}
+.pair p{margin-top:12px}.pair a,.item a{font-weight:600}
+@media(max-width:820px){.two,.pair{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="echo band" id="tools"><div class="wrap">
+  <div class="two">
+    <div>
+      <h2>EchoSub</h2>
+      <p data-ar="ترجمة مكتوبة ومباشرة لأي صوت يشتغل على جهازك: فيديو أو بث أو مكالمة أو لعبة. يتعرّف على قرابة 100 لغة، ويلوّن كلام كل متحدث، ويعمل على جهازك نفسه.">Live translated captions for whatever your PC is playing: a video, a stream, a call, a game. It recognizes almost 100 languages, gives each speaker a color, and runs on your own machine.</p>
+      <div class="acts">
+        <a class="btn" href="https://github.com/mPhpMaster/echo-sub/releases/latest" data-ar="حمّله لويندوز">Download for Windows</a>
+        <a class="btn alt" href="https://github.com/mPhpMaster/echo-sub" data-ar="الكود المصدري">Source code</a>
+      </div>
+    </div>
+    <div class="caps" role="group" aria-label="Example captions" data-ar-label="مثال على الترجمة">
+      <div><span lang="en" dir="ltr">So what do you think about the new design?</span><b lang="ar" dir="rtl">إذن ما رأيك في التصميم الجديد؟</b></div>
+      <div class="b"><span lang="en" dir="ltr">Honestly, it looks great — much cleaner than before.</span><b lang="ar" dir="rtl">بصراحة، يبدو رائعًا — أنظف بكثير من قبل.</b></div>
+      <div><span lang="en" dir="ltr">Let's ship it on Friday then.</span><b lang="ar" dir="rtl">لنطلقه يوم الجمعة إذن.</b></div>
+    </div>
+  </div>
+  <div class="pair">
+    <img src="assets/home/lens.jpg" width="1140" height="520" loading="lazy" alt="A comic panel in English beside the same panel translated into Arabic" data-ar-alt="لوحة قصة مصوّرة بالإنجليزية وبجانبها اللوحة نفسها مترجمة إلى العربية">
+    <div>
+      <h3><a href="https://github.com/mPhpMaster/echo-sub-lens">EchoSub Lens</a></h3>
+      <p data-ar="يترجم النص الظاهر على الشاشة في مكانه: جزء تحدده، أو الشاشة كاملة، أو عدسة تتبع الماوس. ويترجم الصور وملفات PDF وWord أيضًا.">Translates the text on your screen in place: an area you pick, the whole screen, or a lens that follows the mouse. It handles pictures, PDF and Word files too.</p>
+      <h3 style="margin-top:32px"><a href="https://github.com/mPhpMaster/sayang-translate-public">Sayang Translate</a></h3>
+      <p data-ar="تطبيق أندرويد لمن يتحادثون بلغات مختلفة. يترجم رسائل واتساب وتيليجرام ويفهم العامية.">An Android app for people who chat in different languages. It translates WhatsApp and Telegram messages, slang included.</p>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.lead{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:18px clamp(28px,5vw,72px);align-items:end;margin-bottom:36px}
+.lead .acts{margin-top:18px}
+.frame{border:2px solid var(--ink)}
+@media(max-width:820px){.lead{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="ats"><div class="wrap">
+  <div class="lead">
+    <h2>ATS CV Studio</h2>
+    <div>
+      <p data-ar="ابنِ سيرة ذاتية تقرؤها أنظمة التوظيف بشكل صحيح، أو افحص سيرتك الحالية وشاهد تقييمها وما ينقصها. يدعم العربية والإنجليزية، ويستورد من PDF وWord ولينكدإن، والفحص كله يتم على جهازك.">Build a CV that hiring software reads correctly, or check the one you have and see its score and what to fix. It works in English and Arabic, imports from PDF, Word and LinkedIn, and does all the checking on your computer.</p>
+      <div class="acts">
+        <a class="btn" href="https://github.com/mPhpMaster/ats-cv-studio/releases/latest" data-ar="حمّله لويندوز">Download for Windows</a>
+        <a class="btn alt" href="https://github.com/mPhpMaster/ats-cv-studio" data-ar="الكود المصدري">Source code</a>
+      </div>
+    </div>
+  </div>
+  <img class="frame" src="assets/home/ats-en.jpg" data-ar-src="assets/home/ats-ar.jpg" width="1400" height="875" loading="lazy" alt="ATS CV Studio with a sample CV scoring 100 out of 100" data-ar-alt="استوديو السيرة الذاتية وفيه سيرة تجريبية تقييمها 100 من 100">
+</div></section>
+
+<style>
+.adc{background:var(--sun);color:var(--sun-text)}
+.adc img{max-width:600px;border:2px solid #12282b}
+.adc pre{margin-top:12px;white-space:pre-wrap;overflow-wrap:anywhere}
+.adc .note{margin-top:clamp(28px,4vw,48px)}
+</style>
+<section class="adc band" id="androiddc"><div class="wrap">
+  <div class="two">
+    <div>
+      <h2>AndroidDC</h2>
+      <p data-ar="تحكّم بجوالات أندرويد من نافذة واحدة على ويندوز: اعرض الشاشة وتحكّم بها، وشارك الإنترنت في الاتجاهين، وأدر الملفات والتطبيقات والرسائل، وخذ نسخة احتياطية. يعمل عبر adb مع أكثر من جوال في الوقت نفسه.">Control your Android phones from one Windows window: mirror the screen, share internet in either direction, manage files, apps and messages, and take backups. It runs over plain adb, with several phones at once.</p>
+      <div class="acts">
+        <a class="btn" href="https://github.com/mPhpMaster/androiddc/releases/latest" data-ar="حمّله لويندوز">Download for Windows</a>
+        <a class="btn alt" href="https://github.com/mPhpMaster/androiddc" data-ar="الكود المصدري">Source code</a>
+      </div>
+    </div>
+    <img src="assets/home/androiddc.jpg" width="540" height="320" loading="lazy" alt="The AndroidDC window with its navigation and phone screen controls" data-ar-alt="نافذة AndroidDC وفيها القائمة الجانبية وأدوات شاشة الجوال">
+  </div>
+  <p class="note" data-ar="أو ثبّته بهذا السطر في PowerShell، دون صلاحيات مسؤول:">Or install it with this line in PowerShell, no administrator rights needed:</p>
+  <pre tabindex="0">irm https://raw.githubusercontent.com/mPhpMaster/androiddc/main/install.ps1 | iex</pre>
+</div></section>
+
+<style>
+.prayer .two{grid-template-columns:minmax(0,7fr) minmax(0,4fr)}
+.prayer img{max-width:330px;margin-inline:auto}
+@media(max-width:820px){.prayer .two{grid-template-columns:minmax(0,1fr)}.prayer img{max-width:270px}}
+</style>
+<section class="prayer band"><div class="wrap two">
+  <div>
+    <h2 data-ar="مواقيت الصلاة">Prayer Times Break</h2>
+    <p data-ar="إذا دخل وقت الصلاة نبّهك، ويمكنه أن يقفل تبويبات المتصفح لتقوم وتصلي. المواقيت تُحسب على جهازك، وبإحدى عشرة لغة، مجانًا وبلا إعلانات ولا تتبّع.">When prayer time comes it reminds you, and it can lock your browser tabs so you step away and pray. Times are calculated on your device, in 11 languages, free, with no ads or tracking.</p>
+    <div class="acts">
+      <a class="btn" href="https://chromewebstore.google.com/detail/prayer-times-reminder/knahkbkmbjghaiillhngjbhoinmeegoc" data-ar="أضفه إلى كروم">Add to Chrome</a>
+      <a class="btn alt" href="https://play.google.com/store/apps/details?id=com.mphpmaster.prayer" data-ar="أندرويد">Android</a>
+      <a class="btn alt" href="https://apps.microsoft.com/detail/9PFTWDWLNL7C" data-ar="ويندوز">Windows</a>
+      <a class="btn alt" href="https://mphpmaster.github.io/prayer-times-reminder-chrome-ext/app/" data-ar="افتحه في المتصفح">Open in browser</a>
+    </div>
+  </div>
+  <img src="assets/home/prayer-en.jpg" data-ar-src="assets/home/prayer-ar.jpg" width="330" height="710" loading="lazy" alt="The app showing a countdown to Maghrib and the day's prayer times" data-ar-alt="التطبيق يعرض العدّ التنازلي لصلاة المغرب ومواقيت اليوم">
+</div></section>
+
+<style>
+.games{background:var(--sun);color:var(--sun-text)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px clamp(20px,3vw,36px);margin-top:36px}
+.cards p{margin-top:12px}
+.shot{aspect-ratio:16/10;object-fit:cover;object-position:top;margin-bottom:18px}
+.also{margin-top:44px;padding-top:22px;border-top:2px solid currentColor;max-width:none}
+@media(max-width:820px){.cards{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="games band" id="games"><div class="wrap">
+  <h2 data-ar="الألعاب">Games</h2>
+  <div class="cards">
+    <div><img class="shot" src="assets/home/wavebreak-en.jpg" data-ar-src="assets/home/wavebreak-ar.jpg" width="960" height="532" loading="lazy" alt="Wavebreak gameplay: a hero in a green field facing small monsters" data-ar-alt="قائمة لعبة Wavebreak بالعربية وخلفها جزيرة وقت الغروب">
+      <h3><a href="https://github.com/mPhpMaster/wavebreak-godot-game">Wavebreak</a></h3>
+      <p data-ar="لعبة نجاة ثلاثية الأبعاد بمحرك Godot، بست خرائط ولعب جماعي حتى أربعة لاعبين على Steam.">A 3D survival game made in Godot, with six maps and online co-op for up to four on Steam.</p></div>
+    <div><img class="shot" src="assets/home/quiz.jpg" width="960" height="600" loading="lazy" alt="A code snippet with six languages to choose from" data-ar-alt="مقطع كود وستة خيارات للغة البرمجة">
+      <h3><a href="https://github.com/mPhpMaster/guess-the-language">Guess the Language</a></h3>
+      <p data-ar="ترى مقطع كود وتخمّن لغته قبل انتهاء الوقت. 12 نمطًا وأكثر من 3,000 سؤال، على ويندوز والويب وديسكورد.">Read a code snippet and name the language before the timer runs out. 12 modes and over 3,000 questions, on Windows, the web and Discord.</p></div>
+    <div><img class="shot" src="assets/home/forge.jpg" width="960" height="600" loading="lazy" alt="The Game Forge library with two generated games" data-ar-alt="مكتبة Game Forge وفيها لعبتان مولّدتان">
+      <h3><a href="https://github.com/mPhpMaster/game-forge-releases">Game Forge</a></h3>
+      <p data-ar="زر واحد، والذكاء الاصطناعي يصمم لعبة متصفح جديدة ويبنيها ويختبرها. برنامج لويندوز.">Press one button and an AI designs, builds and tests a new browser game. A Windows app.</p></div>
+  </div>
+  <p class="also"><span data-ar="وأيضًا:">Also:</span>
+    <a href="https://github.com/mPhpMaster/maqlab" data-ar="مقلب">Maqlab</a><span data-ar="، لعبة جماعية من الجوال؛">, a party game played from phones;</span>
+    <a href="https://github.com/mPhpMaster/letterup">LetterUp</a><span data-ar="، لعبة كلمات على ديسكورد؛">, a Discord word game;</span>
+    <a href="https://github.com/mPhpMaster/mto-game">MTO</a><span data-ar="، لعبة بطاقات استراتيجية بالعربية.">, an Arabic strategy card game.</span></p>
+</div></section>
+
+<style>
+.lar .two{align-items:start}
+pre{margin:26px 0 0;padding:22px;background:#041518;color:#e9f2f1;overflow-x:auto;direction:ltr;text-align:left;font:15px/1.7 ui-monospace,Consolas,Menlo,monospace}
+pre i{font-style:normal;color:#ffd95c}pre s{text-decoration:none;color:#8fb0b3}
+.item{padding-block:18px;border-top:1px solid var(--line)}.item:first-child{border-top:0;padding-top:0}
+.item p{color:var(--soft);margin-top:4px}.item b{font-weight:600;color:var(--link);white-space:nowrap;margin-inline-start:10px}
+.item a{font-size:18px}.item a,.item b{unicode-bidi:isolate;overflow-wrap:anywhere}.item b{display:inline-block}
+</style>
+<section class="lar band" id="laravel"><div class="wrap two">
+  <div>
+    <h2 data-ar="حزم Laravel">Laravel packages</h2>
+    <p data-ar="35 حزمة منشورة على Packagist. أكثرها استخدامًا تولّد رمز QR للفوترة الإلكترونية (زاتكا):">35 packages published on Packagist. The most used one makes the QR code for Saudi e-invoices (ZATCA):</p>
+<pre tabindex="0">TagBag::make()
+  -&gt;setCompany(<i>'Company name'</i>)
+  -&gt;setVatId(<i>'311111111111113'</i>)
+  -&gt;setInvoiceDate(<i>'2023-11-24T03:48:00Z'</i>)
+  -&gt;setInvoiceTotalAmount(<i>'100'</i>)
+  -&gt;setVatAmount(<i>'15'</i>)
+  -&gt;toImage(); <s>// QR code</s></pre>
+    <div class="acts"><a class="btn" href="https://packagist.org/packages/mphpmaster/" data-ar="كل الحزم على Packagist">All packages on Packagist</a></div>
+  </div>
+  <div>
+    <div class="item"><a href="https://github.com/mPhpMaster/laravel-zatca">laravel-zatca</a><b data-ar="2.5 ألف تثبيت">2.5k installs</b><p data-ar="رمز QR للفوترة الإلكترونية، نصًا أو صورة.">E-invoicing QR codes, as text or an image.</p></div>
+    <div class="item"><a href="https://github.com/mPhpMaster/laravel-nova-sanadwa-whatsapp">laravel-nova-sanadwa-whatsapp</a><p data-ar="واتساب داخل Laravel وNova: إشعارات وقوالب وسجل رسائل ومحادثات.">WhatsApp in Laravel and Nova: notifications, templates, a message log and conversations.</p></div>
+    <div class="item"><a href="https://github.com/mPhpMaster/rag-ai-training">rag-ai-training</a><p data-ar="تطبيق Laravel كامل: قاعدة معرفة ومساعد محادثة يجيب منها ويذكر مصادره.">A full Laravel app: a knowledge base and a chatbot that answers from it and names its sources.</p></div>
+    <div class="item"><a href="https://github.com/mPhpMaster/laravel-builder-filter">laravel-builder-filter</a><p data-ar="يبني استعلامات Eloquent من طلبات الـ API.">Builds Eloquent queries from API requests.</p></div>
+    <div class="item"><a href="https://github.com/mPhpMaster/laravel-model-translation-helpers">laravel-model-translation-helpers</a><p data-ar="دوال تساعد على ترجمة نماذج Laravel.">Helpers for translating Laravel models.</p></div>
+    <div class="item"><a href="https://github.com/mPhpMaster/laravel-helpers">laravel-helpers</a><p data-ar="مجموعة الدوال المساعدة لتطبيقات Laravel.">A collection of helper functions for Laravel apps.</p></div>
+  </div>
+</div></section>
+
+<style>
+.more{padding-top:0}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px clamp(24px,4vw,56px);margin-top:36px}
+.grid p{color:var(--soft);margin-top:8px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.grid{grid-template-columns:minmax(0,1fr);gap:28px}}
+</style>
+<section class="more band"><div class="wrap">
+  <h2 data-ar="مشاريع أخرى">More projects</h2>
+  <div class="grid">
+    <div><h3><a href="https://github.com/mPhpMaster/FriendsInVoice">FriendsInVoice</a></h3><p data-ar="إضافة Vencord تعرض أصدقاءك في غرف ديسكورد الصوتية، وتنضم إليهم بضغطة.">A Vencord plugin that shows which Discord voice rooms your friends are in, with one-click join.</p></div>
+    <div><h3><a href="https://github.com/mPhpMaster/what-to-watch" data-ar="وش أشاهد؟">What2Watch</a></h3><p data-ar="خمسة أسئلة سريعة ويرشّح لك ما تشاهده على شاهد أو نتفليكس.">Five quick questions, then something to watch on Shahid or Netflix.</p></div>
+    <div><h3><a href="https://github.com/mPhpMaster/SteganographyPy">SteganographyPy</a></h3><p data-ar="يخفي ملفات ZIP مشفّرة داخل ملفات وسائط عادية.">Hides encrypted ZIP archives inside ordinary media files.</p></div>
+    <div><h3><a href="UnderZ/">UnderZ</a></h3><p data-ar="مكتبة JavaScript صغيرة بلا أي اعتماديات. التوثيق هنا في الموقع.">A small JavaScript library with no dependencies. Its documentation lives on this site.</p></div>
+  </div>
+</div></section>
+</main>
+
+<style>
+.contact{background:var(--deep);color:#fff}
+.contact ul{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:20px 32px}
+.contact li span{display:block;color:#b5cdcf;font-size:15px}.contact li a{font-size:18px;font-weight:600;overflow-wrap:anywhere;display:inline-block;padding-block:6px}
+.foot{display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between;margin-top:64px;color:#b5cdcf;font-size:15px}
+</style>
+<footer class="contact band" id="contact"><div class="wrap">
+  <h2 data-ar="تواصل معي">Get in touch</h2>
+  <p style="margin-top:18px" data-ar="يسعدني التعاون على المكتبات وحزم التطوير والأدوات.">I'm happy to collaborate on libraries, SDKs and tools.</p>
+  <ul>
+    <li><span data-ar="البريد">Email</span><a href="mailto:mPhpMaster@gmail.com" dir="ltr">mPhpMaster@gmail.com</a></li>
+    <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/mohammad-al-safadi" dir="ltr">mohammad-al-safadi</a></li>
+    <li><span>GitHub</span><a href="https://github.com/mPhpMaster" dir="ltr">mPhpMaster</a></li>
+    <li><span>X</span><a href="https://x.com/mrhlack" dir="ltr">@mrhlack</a></li>
+  </ul>
+  <div class="foot"><span data-ar="أقف مع فلسطين 🍉">I stand with Palestine 🍉</span><a href="https://github.com/mPhpMaster/mphpmaster.github.io" data-ar="كود هذه الصفحة">Source of this page</a></div>
+</div></footer>
+
+<script src="assets/home/pets.js"></script>
+<script>
+{
+// ---- Language: English is in the HTML, Arabic is in the data-ar* attributes.
+const root=document.documentElement,btn=document.getElementById('lang');
+const texts=[...document.querySelectorAll('[data-ar]')].map(e=>[e,e.textContent]);
+const attrs=[];
+for(const [data,attr] of [['data-ar-src','src'],['data-ar-alt','alt'],['data-ar-label','aria-label']])
+  for(const e of document.querySelectorAll(`[${data}]`))attrs.push([e,attr,e.getAttribute(attr),e.getAttribute(data)]);
+const isAr=()=>root.lang==='ar';
+function setLang(l){
+  const ar=l==='ar';
+  root.lang=l;root.dir=ar?'rtl':'ltr';
+  for(const [e,en] of texts)e.textContent=ar?e.dataset.ar:en;
+  for(const [e,a,en,arv] of attrs)e.setAttribute(a,ar?arv:en);
+  btn.textContent=ar?'English':'العربية';btn.lang=ar?'en':'ar';
+  document.title=ar?'محمد الصفدي':'Mohammad Al-Safadi';
+  for(const p of pets){p.el.setAttribute('aria-label',p.d.name[ar?1:0]);p.say.textContent=''}
+}
+
+// ---- Pets walking along the bottom of the first screen.
+const stage=document.getElementById('stage'),pets=[];
+const still=matchMedia('(prefers-reduced-motion:reduce)');
+function draw(p,frame){
+  if(p.frame===frame)return;p.frame=frame;
+  const c=p.ctx;c.clearRect(0,0,16,16);
+  p.d.sprites[frame].forEach((row,y)=>[...row].forEach((k,x)=>{if(p.d.pal[k]){c.fillStyle=p.d.pal[k];c.fillRect(x,y,1,1)}}));
+}
+const count=innerWidth<640?4:7;
+Object.values(window.PETS||{}).slice(0,count).forEach((d,i)=>{
+  const el=document.createElement('button'),cv=document.createElement('canvas'),say=document.createElement('span');
+  el.className='pet';el.type='button';cv.width=cv.height=16;say.className='say';say.setAttribute('role','status');
+  el.append(cv,say);stage.append(el);
+  const p={d,el,cv,say,ctx:cv.getContext('2d'),at:(i+.5)/count,dir:i%2?-1:1,rest:0,n:0};
+  el.onclick=()=>{const lines=d.say[isAr()?1:0];say.textContent=lines[p.n++%lines.length];p.rest=2.2;if(still.matches)setTimeout(()=>say.textContent='',2200)};
+  pets.push(p);
+});
+let last=0,visible=true,raf=0;
+function place(p,w){p.el.style.transform=`translateX(${Math.round(p.at*w)}px)`;p.cv.style.transform=p.dir<0?'scaleX(-1)':''}
+function tick(t){
+  const dt=Math.min((t-last)/1000,.05),w=stage.clientWidth-(pets[0]?.el.offsetWidth||80);last=t;
+  for(const p of pets){
+    if(p.rest>0){p.rest-=dt;draw(p,(t/300|0)%2?'bob':'idle');if(p.rest<=0)p.say.textContent=''}
+    else{
+      p.at+=p.dir*p.d.speed*34*dt/w;
+      if(p.at<.02){p.at=.02;p.dir=1}if(p.at>.98){p.at=.98;p.dir=-1}
+      if(Math.random()<dt*.08)p.rest=1.5+Math.random()*2;
+      draw(p,(t/180|0)%2?'move1':'move2');
+    }
+    place(p,w);
+  }
+  raf=requestAnimationFrame(tick);
+}
+function run(){
+  cancelAnimationFrame(raf);
+  if(still.matches){const w=stage.clientWidth-80;for(const p of pets){draw(p,'idle');place(p,w)}}
+  else if(visible)raf=requestAnimationFrame(t=>{last=t;tick(t)});
+}
+const watch=new IntersectionObserver(e=>{visible=e[0].isIntersecting;run()});watch.observe(stage);
+still.addEventListener('change',run);addEventListener('resize',run);
+
+btn.onclick=()=>{const l=isAr()?'en':'ar';setLang(l);history.replaceState(null,'','#'+l);try{localStorage.setItem('lang',l)}catch(e){}};
+addEventListener('hashchange',()=>{const l=location.hash.slice(1);if(l==='ar'||l==='en')setLang(l)});
+setLang(root.lang);run();
+}
+</script>
+</body>
+</html>
