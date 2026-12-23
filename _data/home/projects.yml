@@ -235,13 +235,6 @@ games_more:
     tech: "TypeScript, Next.js"
     links:
       - [source, "https://github.com/mPhpMaster/pronunciation-challenge"]
-  - name: What2Watch
-    name_ar: وش أشاهد؟
-    en: "Five questions, then something to watch on Shahid or Netflix."
-    ar: "خمسة أسئلة ثم ترشيح لما تشاهده على شاهد أو نتفليكس."
-    tech: "TypeScript, Next.js"
-    links:
-      - [source, "https://github.com/mPhpMaster/what-to-watch"]
   - name: Laundry management
     name_ar: نظام إدارة مغاسل
     en: "Point of sale, orders, customers and staff for a laundry."
